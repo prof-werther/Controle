@@ -1,8 +1,20 @@
+// ===========================================================================
+// IFSC - Câmpus Araranguá
+// AQUISIÇÃO DE DADOS E FILTRAGEM
+// Prof. Dr. Werther Serralheiro
+//
+// Neste algoritmo, o sinal adquirido em pinPot tem um 
+// ruído digital simulado e passa por dois filtros:
+// - Média Móvel: com parâmetro tam_buffer
+// - Primeira Ordem Recursivo: com parâmetro alfa 
+//
+// ===========================================================================
+
 #define pinPot A0     // constantes
 #define Ts 50
 #define alfa 0.005        // parâmetro do filtro recursivo
 #define tam_buffer 300    // parâmetro do filtro média móvel
-#define amp_Ruido 500     // em millivolt
+#define amp_Ruido 500     // amplitude do ruído em millivolt
 
 float tensao;         // variáveis
 float sinal;

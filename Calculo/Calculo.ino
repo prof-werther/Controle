@@ -1,3 +1,13 @@
+// ===========================================================================
+// IFSC - Câmpus Araranguá
+// AQUISIÇÃO DE DADOS, DERIVADA E INTEGRAL
+// Prof. Dr. Werther Serralheiro
+//
+// Neste algoritmo, o sinal adquirido em pinPot tem sua
+// derivada e integral calculadas
+//
+// ===========================================================================
+
 #define pinPot A0     // constantes
 #define Ts 500.00        // tempo de processamento
 
