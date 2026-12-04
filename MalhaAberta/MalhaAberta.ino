@@ -9,7 +9,8 @@
 // ===========================================================================
 
 
-#define pin_out 3     // definição do pino de saída
+#define pin_out1 3     // definição do pino de saída
+#define pin_out2 5     // definição do pino de saída
 #define pin_in A0     // definição do pino de entrada
 #define Ts 100        // definição do tempo de processo
 
